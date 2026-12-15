@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T15:24:41.334505+07:00",
-    "rows": 1423
+    "generated_at": "2026-12-15T21:30:54.424045+07:00",
+    "rows": 1424
   },
   "days": [
     {
@@ -116116,11 +116116,6 @@
           "time": "2026-12-13T17:06:00+07:00",
           "height": 0.17,
           "type": "low"
-        },
-        {
-          "time": "2026-12-13T23:15:00+07:00",
-          "height": 0.3,
-          "type": "high"
         }
       ],
       "pressure_data": [
@@ -116275,86 +116270,86 @@
         },
         {
           "time": "2026-12-14T05:00:00+07:00",
-          "pressure": 988.33
+          "pressure": 988.46
         },
         {
           "time": "2026-12-14T06:00:00+07:00",
-          "pressure": 988.86
-        },
-        {
-          "time": "2026-12-14T07:00:00+07:00",
-          "pressure": 989.39
-        },
-        {
-          "time": "2026-12-14T08:00:00+07:00",
-          "pressure": 989.83
-        },
-        {
-          "time": "2026-12-14T09:00:00+07:00",
-          "pressure": 990.27
-        },
-        {
-          "time": "2026-12-14T10:00:00+07:00",
-          "pressure": 990.71
-        },
-        {
-          "time": "2026-12-14T11:00:00+07:00",
-          "pressure": 990.09
-        },
-        {
-          "time": "2026-12-14T12:00:00+07:00",
-          "pressure": 989.47
-        },
-        {
-          "time": "2026-12-14T13:00:00+07:00",
-          "pressure": 988.86
-        },
-        {
-          "time": "2026-12-14T14:00:00+07:00",
-          "pressure": 988.58
-        },
-        {
-          "time": "2026-12-14T15:00:00+07:00",
-          "pressure": 988.31
-        },
-        {
-          "time": "2026-12-14T16:00:00+07:00",
-          "pressure": 988.04
-        },
-        {
-          "time": "2026-12-14T17:00:00+07:00",
-          "pressure": 988.59
-        },
-        {
-          "time": "2026-12-14T18:00:00+07:00",
           "pressure": 989.14
         },
         {
+          "time": "2026-12-14T07:00:00+07:00",
+          "pressure": 989.81
+        },
+        {
+          "time": "2026-12-14T08:00:00+07:00",
+          "pressure": 990.25
+        },
+        {
+          "time": "2026-12-14T09:00:00+07:00",
+          "pressure": 990.7
+        },
+        {
+          "time": "2026-12-14T10:00:00+07:00",
+          "pressure": 991.15
+        },
+        {
+          "time": "2026-12-14T11:00:00+07:00",
+          "pressure": 990.59
+        },
+        {
+          "time": "2026-12-14T12:00:00+07:00",
+          "pressure": 990.04
+        },
+        {
+          "time": "2026-12-14T13:00:00+07:00",
+          "pressure": 989.49
+        },
+        {
+          "time": "2026-12-14T14:00:00+07:00",
+          "pressure": 989.24
+        },
+        {
+          "time": "2026-12-14T15:00:00+07:00",
+          "pressure": 988.99
+        },
+        {
+          "time": "2026-12-14T16:00:00+07:00",
+          "pressure": 988.74
+        },
+        {
+          "time": "2026-12-14T17:00:00+07:00",
+          "pressure": 989.22
+        },
+        {
+          "time": "2026-12-14T18:00:00+07:00",
+          "pressure": 989.7
+        },
+        {
           "time": "2026-12-14T19:00:00+07:00",
-          "pressure": 989.68
+          "pressure": 990.17
         },
         {
           "time": "2026-12-14T20:00:00+07:00",
-          "pressure": 990.05
+          "pressure": 990.31
         },
         {
           "time": "2026-12-14T21:00:00+07:00",
-          "pressure": 990.41
+          "pressure": 990.45
         },
         {
           "time": "2026-12-14T22:00:00+07:00",
-          "pressure": 990.77
+          "pressure": 990.59
         },
         {
           "time": "2026-12-14T23:00:00+07:00",
-          "pressure": 990.52
+          "pressure": 990.42
         }
       ],
       "sea_level": 0.86,
-      "water_temperature": 27.66,
-      "wind_speed": 2.01,
-      "wind_direction": 148.04,
-      "wave_height": 1.05
+      "water_temperature": 27.68,
+      "wind_speed": 1.81,
+      "wind_direction": 138.42,
+      "wave_height": 1.06
     },
     {
       "vietnam_date": "15/12/2026",
@@ -116379,106 +116374,106 @@
       "pressure_data": [
         {
           "time": "2026-12-15T00:00:00+07:00",
-          "pressure": 990.26
+          "pressure": 990.24
         },
         {
           "time": "2026-12-15T01:00:00+07:00",
-          "pressure": 990.01
+          "pressure": 990.07
         },
         {
           "time": "2026-12-15T02:00:00+07:00",
-          "pressure": 989.78
+          "pressure": 989.98
         },
         {
           "time": "2026-12-15T03:00:00+07:00",
-          "pressure": 989.56
+          "pressure": 989.89
         },
         {
           "time": "2026-12-15T04:00:00+07:00",
-          "pressure": 989.33
+          "pressure": 989.8
         },
         {
           "time": "2026-12-15T05:00:00+07:00",
-          "pressure": 989.87
+          "pressure": 990.15
         },
         {
           "time": "2026-12-15T06:00:00+07:00",
-          "pressure": 990.4
+          "pressure": 990.5
         },
         {
           "time": "2026-12-15T07:00:00+07:00",
-          "pressure": 990.93
+          "pressure": 990.85
         },
         {
           "time": "2026-12-15T08:00:00+07:00",
-          "pressure": 991.25
+          "pressure": 991.1
         },
         {
           "time": "2026-12-15T09:00:00+07:00",
-          "pressure": 991.56
+          "pressure": 991.36
         },
         {
           "time": "2026-12-15T10:00:00+07:00",
-          "pressure": 991.88
+          "pressure": 991.62
         },
         {
           "time": "2026-12-15T11:00:00+07:00",
-          "pressure": 991.07
+          "pressure": 991.1
         },
         {
           "time": "2026-12-15T12:00:00+07:00",
-          "pressure": 990.27
+          "pressure": 990.58
         },
         {
           "time": "2026-12-15T13:00:00+07:00",
-          "pressure": 989.46
+          "pressure": 990.05
         },
         {
           "time": "2026-12-15T14:00:00+07:00",
-          "pressure": 989.24
+          "pressure": 989.75
         },
         {
           "time": "2026-12-15T15:00:00+07:00",
-          "pressure": 989.01
+          "pressure": 989.44
         },
         {
           "time": "2026-12-15T16:00:00+07:00",
-          "pressure": 988.79
+          "pressure": 989.13
         },
         {
           "time": "2026-12-15T17:00:00+07:00",
-          "pressure": 989.4
+          "pressure": 989.65
         },
         {
           "time": "2026-12-15T18:00:00+07:00",
-          "pressure": 990.01
+          "pressure": 990.18
         },
         {
           "time": "2026-12-15T19:00:00+07:00",
-          "pressure": 990.62
+          "pressure": 990.71
         },
         {
           "time": "2026-12-15T20:00:00+07:00",
-          "pressure": 990.87
+          "pressure": 990.9
         },
         {
           "time": "2026-12-15T21:00:00+07:00",
-          "pressure": 991.12
+          "pressure": 991.09
         },
         {
           "time": "2026-12-15T22:00:00+07:00",
-          "pressure": 991.37
+          "pressure": 991.29
         },
         {
           "time": "2026-12-15T23:00:00+07:00",
-          "pressure": 991.11
+          "pressure": 990.94
         }
       ],
       "sea_level": 0.9,
-      "water_temperature": 27.54,
-      "wind_speed": 2.61,
-      "wind_direction": 139.45,
-      "wave_height": 1.5
+      "water_temperature": 27.5,
+      "wind_speed": 2.57,
+      "wind_direction": 135.62,
+      "wave_height": 1.41
     },
     {
       "vietnam_date": "16/12/2026",
@@ -116508,106 +116503,106 @@
       "pressure_data": [
         {
           "time": "2026-12-16T00:00:00+07:00",
-          "pressure": 990.84
-        },
-        {
-          "time": "2026-12-16T01:00:00+07:00",
           "pressure": 990.58
         },
         {
+          "time": "2026-12-16T01:00:00+07:00",
+          "pressure": 990.23
+        },
+        {
           "time": "2026-12-16T02:00:00+07:00",
-          "pressure": 990.15
+          "pressure": 989.93
         },
         {
           "time": "2026-12-16T03:00:00+07:00",
-          "pressure": 989.73
+          "pressure": 989.63
         },
         {
           "time": "2026-12-16T04:00:00+07:00",
-          "pressure": 989.3
+          "pressure": 989.33
         },
         {
           "time": "2026-12-16T05:00:00+07:00",
-          "pressure": 989.78
+          "pressure": 989.66
         },
         {
           "time": "2026-12-16T06:00:00+07:00",
-          "pressure": 990.26
+          "pressure": 989.99
         },
         {
           "time": "2026-12-16T07:00:00+07:00",
-          "pressure": 990.73
+          "pressure": 990.32
         },
         {
           "time": "2026-12-16T08:00:00+07:00",
-          "pressure": 991.04
+          "pressure": 990.57
         },
         {
           "time": "2026-12-16T09:00:00+07:00",
-          "pressure": 991.36
+          "pressure": 990.82
         },
         {
           "time": "2026-12-16T10:00:00+07:00",
-          "pressure": 991.67
+          "pressure": 991.07
         },
         {
           "time": "2026-12-16T11:00:00+07:00",
-          "pressure": 990.62
+          "pressure": 990.2
         },
         {
           "time": "2026-12-16T12:00:00+07:00",
-          "pressure": 989.57
+          "pressure": 989.33
         },
         {
           "time": "2026-12-16T13:00:00+07:00",
-          "pressure": 988.53
+          "pressure": 988.46
         },
         {
           "time": "2026-12-16T14:00:00+07:00",
-          "pressure": 988.17
+          "pressure": 988.05
         },
         {
           "time": "2026-12-16T15:00:00+07:00",
-          "pressure": 987.82
+          "pressure": 987.64
         },
         {
           "time": "2026-12-16T16:00:00+07:00",
-          "pressure": 987.47
+          "pressure": 987.23
         },
         {
           "time": "2026-12-16T17:00:00+07:00",
-          "pressure": 988.01
+          "pressure": 987.71
         },
         {
           "time": "2026-12-16T18:00:00+07:00",
-          "pressure": 988.55
+          "pressure": 988.19
         },
         {
           "time": "2026-12-16T19:00:00+07:00",
-          "pressure": 989.09
+          "pressure": 988.66
         },
         {
           "time": "2026-12-16T20:00:00+07:00",
-          "pressure": 989.42
+          "pressure": 989.14
         },
         {
           "time": "2026-12-16T21:00:00+07:00",
-          "pressure": 989.74
+          "pressure": 989.62
         },
         {
           "time": "2026-12-16T22:00:00+07:00",
-          "pressure": 990.06
+          "pressure": 990.1
         },
         {
           "time": "2026-12-16T23:00:00+07:00",
-          "pressure": 989.73
+          "pressure": 989.84
         }
       ],
-      "sea_level": 0.94,
-      "water_temperature": 27.46,
-      "wind_speed": 2.01,
-      "wind_direction": 135.61,
-      "wave_height": 1.63
+      "sea_level": 0.95,
+      "water_temperature": 27.44,
+      "wind_speed": 1.85,
+      "wind_direction": 140.24,
+      "wave_height": 1.76
     },
     {
       "vietnam_date": "17/12/2026",
@@ -116637,106 +116632,106 @@
       "pressure_data": [
         {
           "time": "2026-12-17T00:00:00+07:00",
-          "pressure": 989.39
+          "pressure": 989.59
         },
         {
           "time": "2026-12-17T01:00:00+07:00",
-          "pressure": 989.05
+          "pressure": 989.33
         },
         {
           "time": "2026-12-17T02:00:00+07:00",
-          "pressure": 988.87
+          "pressure": 989.1
         },
         {
           "time": "2026-12-17T03:00:00+07:00",
-          "pressure": 988.69
+          "pressure": 988.86
         },
         {
           "time": "2026-12-17T04:00:00+07:00",
-          "pressure": 988.51
+          "pressure": 988.62
         },
         {
           "time": "2026-12-17T05:00:00+07:00",
-          "pressure": 989.15
+          "pressure": 989.24
         },
         {
           "time": "2026-12-17T06:00:00+07:00",
-          "pressure": 989.79
+          "pressure": 989.85
         },
         {
           "time": "2026-12-17T07:00:00+07:00",
-          "pressure": 990.42
+          "pressure": 990.47
         },
         {
           "time": "2026-12-17T08:00:00+07:00",
-          "pressure": 990.78
+          "pressure": 990.75
         },
         {
           "time": "2026-12-17T09:00:00+07:00",
-          "pressure": 991.14
+          "pressure": 991.03
         },
         {
           "time": "2026-12-17T10:00:00+07:00",
-          "pressure": 991.49
+          "pressure": 991.31
         },
         {
           "time": "2026-12-17T11:00:00+07:00",
-          "pressure": 990.6
+          "pressure": 990.57
         },
         {
           "time": "2026-12-17T12:00:00+07:00",
-          "pressure": 989.71
+          "pressure": 989.83
         },
         {
           "time": "2026-12-17T13:00:00+07:00",
-          "pressure": 988.82
+          "pressure": 989.08
         },
         {
           "time": "2026-12-17T14:00:00+07:00",
-          "pressure": 988.68
+          "pressure": 988.95
         },
         {
           "time": "2026-12-17T15:00:00+07:00",
-          "pressure": 988.54
+          "pressure": 988.81
         },
         {
           "time": "2026-12-17T16:00:00+07:00",
-          "pressure": 988.41
+          "pressure": 988.68
         },
         {
           "time": "2026-12-17T17:00:00+07:00",
-          "pressure": 989.05
+          "pressure": 989.14
         },
         {
           "time": "2026-12-17T18:00:00+07:00",
-          "pressure": 989.68
+          "pressure": 989.6
         },
         {
           "time": "2026-12-17T19:00:00+07:00",
-          "pressure": 990.32
+          "pressure": 990.06
         },
         {
           "time": "2026-12-17T20:00:00+07:00",
-          "pressure": 990.64
+          "pressure": 990.37
         },
         {
           "time": "2026-12-17T21:00:00+07:00",
-          "pressure": 990.97
+          "pressure": 990.67
         },
         {
           "time": "2026-12-17T22:00:00+07:00",
-          "pressure": 991.29
+          "pressure": 990.98
         },
         {
           "time": "2026-12-17T23:00:00+07:00",
-          "pressure": 990.87
+          "pressure": 990.78
         }
       ],
-      "sea_level": 0.94,
-      "water_temperature": 27.45,
-      "wind_speed": 1.97,
-      "wind_direction": 145.46,
-      "wave_height": 1.52
+      "sea_level": 0.95,
+      "water_temperature": 27.43,
+      "wind_speed": 1.05,
+      "wind_direction": 132.34,
+      "wave_height": 1.64
     },
     {
       "vietnam_date": "18/12/2026",
@@ -116761,106 +116756,106 @@
       "pressure_data": [
         {
           "time": "2026-12-18T00:00:00+07:00",
-          "pressure": 990.45
+          "pressure": 990.58
         },
         {
           "time": "2026-12-18T01:00:00+07:00",
-          "pressure": 990.04
+          "pressure": 990.38
         },
         {
           "time": "2026-12-18T02:00:00+07:00",
-          "pressure": 989.98
+          "pressure": 990.12
         },
         {
           "time": "2026-12-18T03:00:00+07:00",
-          "pressure": 989.93
+          "pressure": 989.87
         },
         {
           "time": "2026-12-18T04:00:00+07:00",
-          "pressure": 989.88
+          "pressure": 989.62
         },
         {
           "time": "2026-12-18T05:00:00+07:00",
-          "pressure": 990.46
+          "pressure": 990.19
         },
         {
           "time": "2026-12-18T06:00:00+07:00",
-          "pressure": 991.03
+          "pressure": 990.76
         },
         {
           "time": "2026-12-18T07:00:00+07:00",
-          "pressure": 991.61
+          "pressure": 991.33
         },
         {
           "time": "2026-12-18T08:00:00+07:00",
-          "pressure": 991.95
+          "pressure": 991.7
         },
         {
           "time": "2026-12-18T09:00:00+07:00",
-          "pressure": 992.29
+          "pressure": 992.06
         },
         {
           "time": "2026-12-18T10:00:00+07:00",
-          "pressure": 992.62
+          "pressure": 992.42
         },
         {
           "time": "2026-12-18T11:00:00+07:00",
-          "pressure": 991.79
+          "pressure": 991.63
         },
         {
           "time": "2026-12-18T12:00:00+07:00",
-          "pressure": 990.96
+          "pressure": 990.84
         },
         {
           "time": "2026-12-18T13:00:00+07:00",
-          "pressure": 990.13
+          "pressure": 990.05
         },
         {
           "time": "2026-12-18T14:00:00+07:00",
-          "pressure": 989.95
+          "pressure": 989.79
         },
         {
           "time": "2026-12-18T15:00:00+07:00",
-          "pressure": 989.77
+          "pressure": 989.53
         },
         {
           "time": "2026-12-18T16:00:00+07:00",
-          "pressure": 989.59
+          "pressure": 989.28
         },
         {
           "time": "2026-12-18T17:00:00+07:00",
-          "pressure": 990.16
+          "pressure": 989.78
         },
         {
           "time": "2026-12-18T18:00:00+07:00",
-          "pressure": 990.73
+          "pressure": 990.28
         },
         {
           "time": "2026-12-18T19:00:00+07:00",
-          "pressure": 991.3
+          "pressure": 990.78
         },
         {
           "time": "2026-12-18T20:00:00+07:00",
-          "pressure": 991.54
+          "pressure": 991.08
         },
         {
           "time": "2026-12-18T21:00:00+07:00",
-          "pressure": 991.77
+          "pressure": 991.39
         },
         {
           "time": "2026-12-18T22:00:00+07:00",
-          "pressure": 992.0
+          "pressure": 991.69
         },
         {
           "time": "2026-12-18T23:00:00+07:00",
-          "pressure": 991.6
+          "pressure": 991.27
         }
       ],
-      "sea_level": 0.9,
+      "sea_level": 0.91,
       "water_temperature": 27.46,
-      "wind_speed": 1.68,
-      "wind_direction": 137.67,
-      "wave_height": 1.26
+      "wind_speed": 1.03,
+      "wind_direction": 147.5,
+      "wave_height": 1.35
     },
     {
       "vietnam_date": "19/12/2026",
@@ -116890,106 +116885,106 @@
       "pressure_data": [
         {
           "time": "2026-12-19T00:00:00+07:00",
-          "pressure": 991.21
+          "pressure": 990.84
         },
         {
           "time": "2026-12-19T01:00:00+07:00",
-          "pressure": 990.82
+          "pressure": 990.42
         },
         {
           "time": "2026-12-19T02:00:00+07:00",
-          "pressure": 990.41
+          "pressure": 990.09
         },
         {
           "time": "2026-12-19T03:00:00+07:00",
-          "pressure": 990.01
+          "pressure": 989.77
         },
         {
           "time": "2026-12-19T04:00:00+07:00",
-          "pressure": 989.6
+          "pressure": 989.45
         },
         {
           "time": "2026-12-19T05:00:00+07:00",
-          "pressure": 990.03
+          "pressure": 989.96
         },
         {
           "time": "2026-12-19T06:00:00+07:00",
-          "pressure": 990.46
+          "pressure": 990.48
         },
         {
           "time": "2026-12-19T07:00:00+07:00",
-          "pressure": 990.9
+          "pressure": 991.0
         },
         {
           "time": "2026-12-19T08:00:00+07:00",
-          "pressure": 1015.98
+          "pressure": 991.27
         },
         {
           "time": "2026-12-19T09:00:00+07:00",
-          "pressure": 1016.03
+          "pressure": 991.53
         },
         {
           "time": "2026-12-19T10:00:00+07:00",
-          "pressure": 1016.07
+          "pressure": 991.8
         },
         {
           "time": "2026-12-19T11:00:00+07:00",
-          "pressure": 1014.93
+          "pressure": 990.86
         },
         {
           "time": "2026-12-19T12:00:00+07:00",
-          "pressure": 1013.8
+          "pressure": 989.92
         },
         {
           "time": "2026-12-19T13:00:00+07:00",
-          "pressure": 1012.66
+          "pressure": 988.97
         },
         {
           "time": "2026-12-19T14:00:00+07:00",
-          "pressure": 1012.69
+          "pressure": 988.79
         },
         {
           "time": "2026-12-19T15:00:00+07:00",
-          "pressure": 1012.73
+          "pressure": 988.6
         },
         {
           "time": "2026-12-19T16:00:00+07:00",
-          "pressure": 1012.76
+          "pressure": 988.41
         },
         {
           "time": "2026-12-19T17:00:00+07:00",
-          "pressure": 1013.61
+          "pressure": 989.11
         },
         {
           "time": "2026-12-19T18:00:00+07:00",
-          "pressure": 1014.47
+          "pressure": 989.8
         },
         {
           "time": "2026-12-19T19:00:00+07:00",
-          "pressure": 1015.32
+          "pressure": 990.5
         },
         {
           "time": "2026-12-19T20:00:00+07:00",
-          "pressure": 1015.68
+          "pressure": 990.91
         },
         {
           "time": "2026-12-19T21:00:00+07:00",
-          "pressure": 1016.03
+          "pressure": 991.33
         },
         {
           "time": "2026-12-19T22:00:00+07:00",
-          "pressure": 1016.39
+          "pressure": 991.75
         },
         {
           "time": "2026-12-19T23:00:00+07:00",
-          "pressure": 1016.16
+          "pressure": 991.58
         }
       ],
-      "sea_level": 0.91,
-      "water_temperature": 27.47,
-      "wind_speed": 3.05,
-      "wind_direction": 126.59,
-      "wave_height": 1.04
+      "sea_level": 0.92,
+      "water_temperature": 27.45,
+      "wind_speed": 1.22,
+      "wind_direction": 94.98,
+      "wave_height": 1.15
     },
     {
       "vietnam_date": "20/12/2026",
@@ -117019,106 +117014,106 @@
       "pressure_data": [
         {
           "time": "2026-12-20T00:00:00+07:00",
-          "pressure": 1015.93
+          "pressure": 991.4
         },
         {
           "time": "2026-12-20T01:00:00+07:00",
-          "pressure": 1015.7
+          "pressure": 991.23
         },
         {
           "time": "2026-12-20T02:00:00+07:00",
-          "pressure": 1015.57
+          "pressure": 991.07
         },
         {
           "time": "2026-12-20T03:00:00+07:00",
-          "pressure": 1015.43
+          "pressure": 990.9
         },
         {
           "time": "2026-12-20T04:00:00+07:00",
-          "pressure": 1015.29
+          "pressure": 990.74
         },
         {
           "time": "2026-12-20T05:00:00+07:00",
-          "pressure": 1015.96
+          "pressure": 991.43
         },
         {
           "time": "2026-12-20T06:00:00+07:00",
-          "pressure": 1016.63
+          "pressure": 992.12
         },
         {
           "time": "2026-12-20T07:00:00+07:00",
-          "pressure": 1017.31
+          "pressure": 992.8
         },
         {
           "time": "2026-12-20T08:00:00+07:00",
-          "pressure": 1017.97
+          "pressure": 993.32
         },
         {
           "time": "2026-12-20T09:00:00+07:00",
-          "pressure": 1018.63
+          "pressure": 993.85
         },
         {
           "time": "2026-12-20T10:00:00+07:00",
-          "pressure": 1019.29
+          "pressure": 994.37
         },
         {
           "time": "2026-12-20T11:00:00+07:00",
-          "pressure": 1018.61
+          "pressure": 994.19
         },
         {
           "time": "2026-12-20T12:00:00+07:00",
-          "pressure": 1017.92
+          "pressure": 994.01
         },
         {
           "time": "2026-12-20T13:00:00+07:00",
-          "pressure": 1017.23
+          "pressure": 993.84
         },
         {
           "time": "2026-12-20T14:00:00+07:00",
-          "pressure": 1017.16
+          "pressure": 993.82
         },
         {
           "time": "2026-12-20T15:00:00+07:00",
-          "pressure": 1017.08
+          "pressure": 993.8
         },
         {
           "time": "2026-12-20T16:00:00+07:00",
-          "pressure": 1017.01
+          "pressure": 993.78
         },
         {
           "time": "2026-12-20T17:00:00+07:00",
-          "pressure": 1017.73
+          "pressure": 994.35
         },
         {
           "time": "2026-12-20T18:00:00+07:00",
-          "pressure": 1018.46
+          "pressure": 994.93
         },
         {
           "time": "2026-12-20T19:00:00+07:00",
-          "pressure": 1019.19
+          "pressure": 995.51
         },
         {
           "time": "2026-12-20T20:00:00+07:00",
-          "pressure": 1019.56
+          "pressure": 995.84
         },
         {
           "time": "2026-12-20T21:00:00+07:00",
-          "pressure": 1019.94
+          "pressure": 996.18
         },
         {
           "time": "2026-12-20T22:00:00+07:00",
-          "pressure": 1020.31
+          "pressure": 996.51
         },
         {
           "time": "2026-12-20T23:00:00+07:00",
-          "pressure": 1020.07
+          "pressure": 996.26
         }
       ],
-      "sea_level": 0.97,
-      "water_temperature": 27.17,
-      "wind_speed": 5.68,
-      "wind_direction": 16.06,
-      "wave_height": 1.97
+      "sea_level": 0.99,
+      "water_temperature": 27.18,
+      "wind_speed": 2.59,
+      "wind_direction": 19.05,
+      "wave_height": 2.57
     },
     {
       "vietnam_date": "21/12/2026",
@@ -117148,106 +117143,106 @@
       "pressure_data": [
         {
           "time": "2026-12-21T00:00:00+07:00",
-          "pressure": 1019.83
+          "pressure": 996.02
         },
         {
           "time": "2026-12-21T01:00:00+07:00",
-          "pressure": 1019.59
+          "pressure": 995.77
         },
         {
           "time": "2026-12-21T02:00:00+07:00",
-          "pressure": 1019.35
+          "pressure": 995.55
         },
         {
           "time": "2026-12-21T03:00:00+07:00",
-          "pressure": 1019.1
+          "pressure": 995.33
         },
         {
           "time": "2026-12-21T04:00:00+07:00",
-          "pressure": 1018.86
+          "pressure": 995.11
         },
         {
           "time": "2026-12-21T05:00:00+07:00",
-          "pressure": 1019.29
+          "pressure": 995.68
         },
         {
           "time": "2026-12-21T06:00:00+07:00",
-          "pressure": 1019.73
+          "pressure": 996.24
         },
         {
           "time": "2026-12-21T07:00:00+07:00",
-          "pressure": 1020.17
+          "pressure": 996.8
         },
         {
           "time": "2026-12-21T08:00:00+07:00",
-          "pressure": 1020.6
+          "pressure": 1020.96
         },
         {
           "time": "2026-12-21T09:00:00+07:00",
-          "pressure": 1021.03
+          "pressure": 1021.45
         },
         {
           "time": "2026-12-21T10:00:00+07:00",
-          "pressure": 1021.46
+          "pressure": 1021.95
         },
         {
           "time": "2026-12-21T11:00:00+07:00",
-          "pressure": 1020.42
+          "pressure": 1020.99
         },
         {
           "time": "2026-12-21T12:00:00+07:00",
-          "pressure": 1019.38
+          "pressure": 1020.03
         },
         {
           "time": "2026-12-21T13:00:00+07:00",
-          "pressure": 1018.34
+          "pressure": 1019.07
         },
         {
           "time": "2026-12-21T14:00:00+07:00",
-          "pressure": 1018.23
+          "pressure": 1019.0
         },
         {
           "time": "2026-12-21T15:00:00+07:00",
-          "pressure": 1018.13
+          "pressure": 1018.92
         },
         {
           "time": "2026-12-21T16:00:00+07:00",
-          "pressure": 1018.02
+          "pressure": 1018.85
         },
         {
           "time": "2026-12-21T17:00:00+07:00",
-          "pressure": 1018.6
+          "pressure": 1019.45
         },
         {
           "time": "2026-12-21T18:00:00+07:00",
-          "pressure": 1019.17
+          "pressure": 1020.06
         },
         {
           "time": "2026-12-21T19:00:00+07:00",
-          "pressure": 1019.75
+          "pressure": 1020.67
         },
         {
           "time": "2026-12-21T20:00:00+07:00",
-          "pressure": 1019.88
+          "pressure": 1020.74
         },
         {
           "time": "2026-12-21T21:00:00+07:00",
-          "pressure": 1020.01
+          "pressure": 1020.82
         },
         {
           "time": "2026-12-21T22:00:00+07:00",
-          "pressure": 1020.14
+          "pressure": 1020.89
         },
         {
           "time": "2026-12-21T23:00:00+07:00",
-          "pressure": 1019.75
+          "pressure": 1020.39
         }
       ],
-      "sea_level": 1.04,
-      "water_temperature": 26.92,
-      "wind_speed": 5.06,
-      "wind_direction": 320.72,
-      "wave_height": 2.62
+      "sea_level": 1.05,
+      "water_temperature": 26.99,
+      "wind_speed": 5.45,
+      "wind_direction": 342.77,
+      "wave_height": 2.84
     },
     {
       "vietnam_date": "22/12/2026",
@@ -117277,106 +117272,106 @@
       "pressure_data": [
         {
           "time": "2026-12-22T00:00:00+07:00",
-          "pressure": 1019.35
+          "pressure": 1019.9
         },
         {
           "time": "2026-12-22T01:00:00+07:00",
-          "pressure": 1018.96
+          "pressure": 1019.4
         },
         {
           "time": "2026-12-22T02:00:00+07:00",
-          "pressure": 1018.69
+          "pressure": 1019.09
         },
         {
           "time": "2026-12-22T03:00:00+07:00",
-          "pressure": 1018.43
+          "pressure": 1018.78
         },
         {
           "time": "2026-12-22T04:00:00+07:00",
-          "pressure": 1018.16
+          "pressure": 1018.47
         },
         {
           "time": "2026-12-22T05:00:00+07:00",
-          "pressure": 1018.66
+          "pressure": 1018.85
         },
         {
           "time": "2026-12-22T06:00:00+07:00",
-          "pressure": 1019.16
+          "pressure": 1019.24
         },
         {
           "time": "2026-12-22T07:00:00+07:00",
-          "pressure": 1019.65
+          "pressure": 1019.63
         },
         {
           "time": "2026-12-22T08:00:00+07:00",
-          "pressure": 1019.96
+          "pressure": 1019.99
         },
         {
           "time": "2026-12-22T09:00:00+07:00",
-          "pressure": 1020.26
+          "pressure": 1020.36
         },
         {
           "time": "2026-12-22T10:00:00+07:00",
-          "pressure": 1020.56
+          "pressure": 1020.73
         },
         {
           "time": "2026-12-22T11:00:00+07:00",
-          "pressure": 1019.51
+          "pressure": 1019.77
         },
         {
           "time": "2026-12-22T12:00:00+07:00",
-          "pressure": 1018.45
+          "pressure": 1018.81
         },
         {
           "time": "2026-12-22T13:00:00+07:00",
-          "pressure": 1017.4
+          "pressure": 1017.85
         },
         {
           "time": "2026-12-22T14:00:00+07:00",
-          "pressure": 1017.03
+          "pressure": 1017.57
         },
         {
           "time": "2026-12-22T15:00:00+07:00",
-          "pressure": 1016.66
+          "pressure": 1017.29
         },
         {
           "time": "2026-12-22T16:00:00+07:00",
-          "pressure": 1016.3
+          "pressure": 1017.01
         },
         {
           "time": "2026-12-22T17:00:00+07:00",
-          "pressure": 1016.78
+          "pressure": 1017.59
         },
         {
           "time": "2026-12-22T18:00:00+07:00",
-          "pressure": 1017.26
+          "pressure": 1018.16
         },
         {
           "time": "2026-12-22T19:00:00+07:00",
-          "pressure": 1017.74
+          "pressure": 1018.74
         },
         {
           "time": "2026-12-22T20:00:00+07:00",
-          "pressure": 1017.76
+          "pressure": 1018.92
         },
         {
           "time": "2026-12-22T21:00:00+07:00",
-          "pressure": 1017.79
+          "pressure": 1019.09
         },
         {
           "time": "2026-12-22T22:00:00+07:00",
-          "pressure": 1017.82
+          "pressure": 1019.27
         },
         {
           "time": "2026-12-22T23:00:00+07:00",
-          "pressure": 1017.22
+          "pressure": 1018.8
         }
       ],
-      "sea_level": 1.01,
-      "water_temperature": 26.82,
-      "wind_speed": 1.78,
-      "wind_direction": 301.06,
-      "wave_height": 1.98
+      "sea_level": 1.02,
+      "water_temperature": 26.87,
+      "wind_speed": 4.86,
+      "wind_direction": 303.82,
+      "wave_height": 2.05
     },
     {
       "vietnam_date": "23/12/2026",
@@ -117406,106 +117401,106 @@
       "pressure_data": [
         {
           "time": "2026-12-23T00:00:00+07:00",
-          "pressure": 1016.62
+          "pressure": 1018.34
         },
         {
           "time": "2026-12-23T01:00:00+07:00",
-          "pressure": 1016.02
+          "pressure": 1017.87
         },
         {
           "time": "2026-12-23T02:00:00+07:00",
-          "pressure": 1015.68
+          "pressure": 1017.53
         },
         {
           "time": "2026-12-23T03:00:00+07:00",
-          "pressure": 1015.33
+          "pressure": 1017.18
         },
         {
           "time": "2026-12-23T04:00:00+07:00",
-          "pressure": 1014.99
+          "pressure": 1016.84
         },
         {
           "time": "2026-12-23T05:00:00+07:00",
-          "pressure": 1015.48
+          "pressure": 1017.31
         },
         {
           "time": "2026-12-23T06:00:00+07:00",
-          "pressure": 1015.98
+          "pressure": 1017.78
         },
         {
           "time": "2026-12-23T07:00:00+07:00",
-          "pressure": 1016.47
+          "pressure": 1018.24
         },
         {
           "time": "2026-12-23T08:00:00+07:00",
-          "pressure": 1016.72
+          "pressure": 1018.55
         },
         {
           "time": "2026-12-23T09:00:00+07:00",
-          "pressure": 1016.97
+          "pressure": 1018.86
         },
         {
           "time": "2026-12-23T10:00:00+07:00",
-          "pressure": 1017.21
+          "pressure": 1019.17
         },
         {
           "time": "2026-12-23T11:00:00+07:00",
-          "pressure": 1016.29
+          "pressure": 1018.28
         },
         {
           "time": "2026-12-23T12:00:00+07:00",
-          "pressure": 1015.37
+          "pressure": 1017.38
         },
         {
           "time": "2026-12-23T13:00:00+07:00",
-          "pressure": 1014.44
+          "pressure": 1016.48
         },
         {
           "time": "2026-12-23T14:00:00+07:00",
-          "pressure": 1014.12
+          "pressure": 1016.3
         },
         {
           "time": "2026-12-23T15:00:00+07:00",
-          "pressure": 1013.79
+          "pressure": 1016.11
         },
         {
           "time": "2026-12-23T16:00:00+07:00",
-          "pressure": 1013.46
+          "pressure": 1015.92
         },
         {
           "time": "2026-12-23T17:00:00+07:00",
-          "pressure": 1014.11
+          "pressure": 1016.55
         },
         {
           "time": "2026-12-23T18:00:00+07:00",
-          "pressure": 1014.76
+          "pressure": 1017.17
         },
         {
           "time": "2026-12-23T19:00:00+07:00",
-          "pressure": 1015.41
+          "pressure": 1017.8
         },
         {
           "time": "2026-12-23T20:00:00+07:00",
-          "pressure": 1015.39
+          "pressure": 1018.01
         },
         {
           "time": "2026-12-23T21:00:00+07:00",
-          "pressure": 1015.37
+          "pressure": 1018.22
         },
         {
           "time": "2026-12-23T22:00:00+07:00",
-          "pressure": 1015.35
+          "pressure": 1018.43
         },
         {
           "time": "2026-12-23T23:00:00+07:00",
-          "pressure": 1014.96
+          "pressure": 1018.05
         }
       ],
-      "sea_level": 1.03,
-      "water_temperature": 26.76,
-      "wind_speed": 1.48,
-      "wind_direction": 300.23,
-      "wave_height": 1.91
+      "sea_level": 1.0,
+      "water_temperature": 26.79,
+      "wind_speed": 1.7,
+      "wind_direction": 304.23,
+      "wave_height": 1.75
     },
     {
       "vietnam_date": "24/12/2026",
@@ -117535,106 +117530,235 @@
       "pressure_data": [
         {
           "time": "2026-12-24T00:00:00+07:00",
-          "pressure": 1014.56
+          "pressure": 1017.67
         },
         {
           "time": "2026-12-24T01:00:00+07:00",
-          "pressure": 1014.17
+          "pressure": 1017.29
         },
         {
           "time": "2026-12-24T02:00:00+07:00",
-          "pressure": 1013.9
+          "pressure": 1017.04
         },
         {
           "time": "2026-12-24T03:00:00+07:00",
-          "pressure": 1013.63
+          "pressure": 1016.8
         },
         {
           "time": "2026-12-24T04:00:00+07:00",
-          "pressure": 1013.36
+          "pressure": 1016.55
         },
         {
           "time": "2026-12-24T05:00:00+07:00",
-          "pressure": 1014.01
+          "pressure": 1017.13
         },
         {
           "time": "2026-12-24T06:00:00+07:00",
-          "pressure": 1014.65
+          "pressure": 1017.71
         },
         {
           "time": "2026-12-24T07:00:00+07:00",
-          "pressure": 1015.3
+          "pressure": 1018.29
         },
         {
           "time": "2026-12-24T08:00:00+07:00",
-          "pressure": 1015.61
+          "pressure": 1018.73
         },
         {
           "time": "2026-12-24T09:00:00+07:00",
-          "pressure": 1015.91
+          "pressure": 1019.16
         },
         {
           "time": "2026-12-24T10:00:00+07:00",
-          "pressure": 1016.22
+          "pressure": 1019.59
         },
         {
           "time": "2026-12-24T11:00:00+07:00",
-          "pressure": 1015.22
+          "pressure": 1018.68
         },
         {
           "time": "2026-12-24T12:00:00+07:00",
-          "pressure": 1014.22
+          "pressure": 1017.77
         },
         {
           "time": "2026-12-24T13:00:00+07:00",
-          "pressure": 1013.22
+          "pressure": 1016.86
         },
         {
           "time": "2026-12-24T14:00:00+07:00",
-          "pressure": 1012.98
+          "pressure": 1016.46
         },
         {
           "time": "2026-12-24T15:00:00+07:00",
-          "pressure": 1012.75
+          "pressure": 1016.06
         },
         {
           "time": "2026-12-24T16:00:00+07:00",
-          "pressure": 1012.52
+          "pressure": 1015.65
         },
         {
           "time": "2026-12-24T17:00:00+07:00",
-          "pressure": 1013.25
+          "pressure": 1016.19
         },
         {
           "time": "2026-12-24T18:00:00+07:00",
-          "pressure": 1013.99
+          "pressure": 1016.74
         },
         {
           "time": "2026-12-24T19:00:00+07:00",
-          "pressure": 1014.72
+          "pressure": 1017.28
         },
         {
           "time": "2026-12-24T20:00:00+07:00",
-          "pressure": 1014.81
+          "pressure": 1017.35
         },
         {
           "time": "2026-12-24T21:00:00+07:00",
-          "pressure": 1014.9
+          "pressure": 1017.43
         },
         {
           "time": "2026-12-24T22:00:00+07:00",
-          "pressure": 1014.99
+          "pressure": 1017.51
         },
         {
           "time": "2026-12-24T23:00:00+07:00",
-          "pressure": 1014.55
+          "pressure": 1017.14
         }
       ],
-      "sea_level": null,
-      "water_temperature": null,
-      "wind_speed": 1.19,
-      "wind_direction": 316.8,
-      "wave_height": 1.69
+      "sea_level": 0.96,
+      "water_temperature": 26.76,
+      "wind_speed": 1.51,
+      "wind_direction": 313.35,
+      "wave_height": 2.19
+    },
+    {
+      "vietnam_date": "25/12/2026",
+      "lunar_date": "17/11",
+      "tidal_data": [
+        {
+          "time": "2026-12-25T05:21:00+07:00",
+          "height": -0.67,
+          "type": "low"
+        },
+        {
+          "time": "2026-12-25T12:58:00+07:00",
+          "height": 0.18,
+          "type": "high"
+        },
+        {
+          "time": "2026-12-25T15:48:00+07:00",
+          "height": 0.13,
+          "type": "low"
+        },
+        {
+          "time": "2026-12-25T22:12:00+07:00",
+          "height": 0.48,
+          "type": "high"
+        }
+      ],
+      "pressure_data": [
+        {
+          "time": "2026-12-25T00:00:00+07:00",
+          "pressure": 1016.77
+        },
+        {
+          "time": "2026-12-25T01:00:00+07:00",
+          "pressure": 1016.4
+        },
+        {
+          "time": "2026-12-25T02:00:00+07:00",
+          "pressure": 1016.19
+        },
+        {
+          "time": "2026-12-25T03:00:00+07:00",
+          "pressure": 1015.97
+        },
+        {
+          "time": "2026-12-25T04:00:00+07:00",
+          "pressure": 1015.76
+        },
+        {
+          "time": "2026-12-25T05:00:00+07:00",
+          "pressure": 1016.25
+        },
+        {
+          "time": "2026-12-25T06:00:00+07:00",
+          "pressure": 1016.74
+        },
+        {
+          "time": "2026-12-25T07:00:00+07:00",
+          "pressure": 1017.22
+        },
+        {
+          "time": "2026-12-25T08:00:00+07:00",
+          "pressure": 1017.59
+        },
+        {
+          "time": "2026-12-25T09:00:00+07:00",
+          "pressure": 1017.95
+        },
+        {
+          "time": "2026-12-25T10:00:00+07:00",
+          "pressure": 1018.31
+        },
+        {
+          "time": "2026-12-25T11:00:00+07:00",
+          "pressure": 1017.36
+        },
+        {
+          "time": "2026-12-25T12:00:00+07:00",
+          "pressure": 1016.41
+        },
+        {
+          "time": "2026-12-25T13:00:00+07:00",
+          "pressure": 1015.46
+        },
+        {
+          "time": "2026-12-25T14:00:00+07:00",
+          "pressure": 1015.12
+        },
+        {
+          "time": "2026-12-25T15:00:00+07:00",
+          "pressure": 1014.78
+        },
+        {
+          "time": "2026-12-25T16:00:00+07:00",
+          "pressure": 1014.43
+        },
+        {
+          "time": "2026-12-25T17:00:00+07:00",
+          "pressure": 1014.95
+        },
+        {
+          "time": "2026-12-25T18:00:00+07:00",
+          "pressure": 1015.47
+        },
+        {
+          "time": "2026-12-25T19:00:00+07:00",
+          "pressure": 1015.98
+        },
+        {
+          "time": "2026-12-25T20:00:00+07:00",
+          "pressure": 1016.14
+        },
+        {
+          "time": "2026-12-25T21:00:00+07:00",
+          "pressure": 1016.29
+        },
+        {
+          "time": "2026-12-25T22:00:00+07:00",
+          "pressure": 1016.45
+        },
+        {
+          "time": "2026-12-25T23:00:00+07:00",
+          "pressure": 1016.06
+        }
+      ],
+      "sea_level": 0.94,
+      "water_temperature": 26.69,
+      "wind_speed": 1.3,
+      "wind_direction": 304.33,
+      "wave_height": 1.98
     }
   ]
 }
